@@ -1,0 +1,13 @@
+fecha,farmacia_id,farmacia,principio_activo,categoria,unidades_dispensadas,stock_actual,stock_minimo
+2024-01-15,F001,Farmacia Central,Amoxicilina,Antibiotico,45,120,50
+2024-01-15,F001,Farmacia Central,Ibuprofeno,Analgesico,80,200,100
+2024-01-15,F002,Farmacia Norte,Amoxicilina,Antibiotico,12,30,50
+2024-01-15,F002,Farmacia Norte,Metformina,Antidiabetico,25,90,40
+2024-01-16,F001,Farmacia Central,Amoxicilina,Antibiotico,60,60,50
+2024-01-16,F001,Farmacia Central,Omeprazol,Gastroprotector,35,180,60
+2024-01-16,F002,Farmacia Norte,Ibuprofeno,Analgesico,90,40,100
+2024-01-16,F003,Farmacia Sur,Amoxicilina,Antibiotico,20,25,50
+2024-01-17,F001,Farmacia Central,Amoxicilina,Antibiotico,55,5,50
+2024-01-17,F002,Farmacia Norte,Metformina,Antidiabetico,30,60,40
+2024-01-17,F003,Farmacia Sur,Ibuprofeno,Analgesico,15,150,100
+2024-01-17,F003,Farmacia Sur,Omeprazol,Gastroprotector,40,20,60
