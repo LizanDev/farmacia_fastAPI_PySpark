@@ -38,6 +38,7 @@ GET	/dispensaciones/resumen	Dispensación total por categoría
 GET	/dispensaciones/alertas	Medicamentos con stock por debajo del mínimo
 GET	/dispensaciones/farmacias	Rendimiento comparativo por farmacia
 
+```
 ## Capturas
 
 ### Resumen por categoría
